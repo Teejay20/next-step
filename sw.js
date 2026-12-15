@@ -1,7 +1,7 @@
 // Keeps a copy of the app's own files so it opens without internet.
 // Saved data is not here: it lives in the browser's database.
-const CACHE = 'next-step-e0b719774849';
-const FILES = ["./","assets/index-IyYTTMqp.js","assets/index-aATxPgVx.css","icon-192.png","icon-512.png","icon-maskable.png","icon.svg","manifest.webmanifest"];
+const CACHE = 'next-step-f3825c66a84b';
+const FILES = ["./","assets/index-DNSbDx14.js","assets/index-TVrIb60H.css","icon-192.png","icon-512.png","icon-maskable.png","icon.svg","manifest.webmanifest"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
